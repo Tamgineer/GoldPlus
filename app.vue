@@ -1,7 +1,8 @@
 <template>
   <div>
-    <navbar/>
-    <NuxtPage/>
+    <NuxtLayout>
+      <NuxtPage/>
+    </NuxtLayout>
   </div>
 </template>
 

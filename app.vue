@@ -1,4 +1,7 @@
 <script setup>
+import { getCurrentUser } from 'vuefire';
+
+const user = getCurrentUser();
 
 </script>
 

@@ -20,6 +20,37 @@ yarn install
 bun install
 ```
 
+you will also need to set up firebase
+
+make a new firebase project
+
+copy the config object and paste it in `nuxt.config.ts`:
+
+```
+export default defineNuxtConfig({
+  devtools: { enabled: true },
+  modules: [
+    `nuxt-vuefire`,
+  ],
+
+  vuefire: {
+    auth: {
+      enabled: true,
+    },
+    config: {
+      apiKey: ...,
+      authDomain: ...,
+      projectId: ...,
+      storageBucket: ...,
+      messagingSenderId: ...,
+      appId: ...,
+      measurementId: ... 
+    },
+  },
+})
+```
+You will also need to set up authentication to google (this project relies on redirects) and a firestore database.
+
 ## Development Server
 
 Start the development server on `http://localhost:3000`:

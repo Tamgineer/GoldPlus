@@ -1,4 +1,4 @@
 # GoldPlus
 A social media page for students
 
-This is the developing branch
+for getting started on the project, see `NuxtREADME.md`

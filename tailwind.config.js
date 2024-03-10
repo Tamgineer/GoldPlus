@@ -16,7 +16,10 @@ export default {
         'primary': '#d895a3',
         'secondary': '#82612f',
         'accent': '#c6b061',
-      }
+      },
+      fontFamily: {
+        body: ["Poppins"]
+      },
     },
   },
   plugins: [],

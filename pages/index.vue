@@ -3,7 +3,7 @@
 </script>
 
 <template>
-    <div class="text-2xl bg-primary font-body">
-        Whereas recognition of the inherent dignity
+    <div class="text-2xl text-primary font-body">
+        Homepage
     </div>
 </template>

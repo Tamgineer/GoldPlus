@@ -1,62 +1,17 @@
 <template>
-    <nav class="navbar-links">
-        <div class="logo">
+    <!--navbar links-->
+    <nav class="bg-background text-body flex relative justify-between items-center">
+        <div class="text-secondary text-4xl m-1 w-max font-bold">
             Gold+
         </div>
-        <div class="navbar-links">
-            <ul>
-                <li><a href="#">Link a</a></li>
-                <li><a href="#">Link b</a></li>
-                <li><a href="#">Link c</a></li>
-                <li><a href="#">Link d</a></li>
+        <div class="flex items-center px-1">
+            <ul class="flex m-0 p-0 list-none">
+                <li class="text-primary"><a class="block no-underline p-2 hover:underline underline-offset-8 decoration-4" href="#">discovery</a></li>
+                <li class="text-primary"><a class="block no-underline p-2 hover:underline underline-offset-8 decoration-4" href="#">Communities</a></li>
             </ul>
+            <img src="/placeholder.png" class="w-10 h-10 rounded-full">
         </div>
         
     </nav>
     
 </template>
-
-<style>
-    nav {
-        display: flex;
-        position: relative;
-        justify-content: space-between;
-        align-items: center;
-        background-color: #58fff7;
-    }    
-
-    li {
-        list-style: none;
-    }
-
-    .navbar-links ul{
-        display: flex;
-        margin: 0;
-        padding: 0;
-    }
-
-    .navbar-links li{
-        list-style: none;
-    }
-
-    .logo{
-        font-size: 2rem;
-        font-weight: bold;
-        margin: 0 .5rem;
-        width: max-content;
-    }
-
-    .navbar-links li a{
-        display: block;
-        text-decoration: none;
-        color: black;
-        padding: 1rem;
-    }
-
-    .navbar-links li a:hover {
-        text-decoration: underline;
-        text-underline-offset: 0.5rem;
-        text-decoration-thickness: 3px;
-    }
-
-</style>

@@ -1,20 +1,12 @@
 <script setup>
-import { getCurrentUser } from 'vuefire';
-
-const user = getCurrentUser();
 
 </script>
 
 <template>
-  <NuxtLayout>
-    <NuxtPage/>
-  </NuxtLayout>
+  <div class="bg-background min-h-screen min-w-screen py-3">
+    <NuxtLayout>
+      <NuxtPage/>
+    </NuxtLayout>
+  </div>
+  
 </template>
-
-<style>
-  body {
-    font-family: Arial, Helvetica, sans-serif;
-    margin: 0;
-    padding: 0;
-  }
-</style>

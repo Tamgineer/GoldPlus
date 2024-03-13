@@ -16,6 +16,7 @@ export default {
         'primary': '#d895a3',
         'secondary': '#82612f',
         'accent': '#c6b061',
+        'googleBlue': '#4285F4',
       },
       fontFamily: {
         body: ["Poppins"]

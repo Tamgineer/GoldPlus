@@ -11,7 +11,7 @@
           <!--user section-->
           <div class="flex items-center space-x-4">
             <!--Placeholder image replace when necessary-->
-            <img src="https://croppola.com/croppola/example-bird2/image.jpg?algorithm=croppola&aspectRatio=1&width=500&thumbnailMaximumWidth=150" class="w-12 h-12 m-1 inline-block rounded-full"/>
+            <img src="/placeholder.png" class="w-12 h-12 m-1 inline-block rounded-full"/>
             <div>
               <div class="font-bold text-l">BirdLover123</div>
               <div class="font-thin text-xs">@birdsAreCool</div>

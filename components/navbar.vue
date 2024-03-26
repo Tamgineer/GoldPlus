@@ -2,7 +2,7 @@
     <!--navbar links-->
     <nav class="bg-background text-body flex relative justify-between items-center">
         <div class="text-secondary text-4xl m-1 w-max font-bold">
-            Gold+
+            <a href="/">Gold+</a>
         </div>
         <div class="flex items-center px-1">
             <ul class="flex m-0 p-0 list-none">

@@ -3,9 +3,9 @@
 </script>
 
 <template>
-    <div class="text-2xl font-body">
+    <div class="text-2xl font-body flex flex-col items-center justify-center">
         <!--post box-->
-        <div class="text-text border max-w-xl my-3 mx-2 text-xl">
+        <div class="text-text w-1/2 border p-1 my-3 mx-2 text-xl">
           <!--user section-->
           <div class="flex items-center space-x-4">
             <!--Placeholder image replace when necessary-->
@@ -19,7 +19,7 @@
           <!--media-->
           <!--text-->
           <form class="mx-1 text-text">
-            <textarea class="bg-background border-none w-full h-20 my-1 resize-none placeholder:text-gray-400" placeholder="Say something!"></textarea>
+            <textarea class="bg-background border-none w-full h-20 my-2 resize-none placeholder:text-gray-400" placeholder="Say something!"></textarea>
           </form>
           <!--content-->
           <div>
@@ -28,16 +28,15 @@
           <!--Interactions-->
           <div class="my-1 flex item-center">
             <!--Heart icon-->
-            <svg class="w-6 h-6 mx-2 fill-none stroke-primary hover:fill-current hover:stroke-none hover:text-red-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><path d="M12 5.881A5.39 5.39 0 0 1 16.05 4C18.822 4 21 6.178 21 8.95c0 3.4-3.055 6.17-7.684 10.367l-.011.01L12 20.515l-1.305-1.179-.036-.032C6.044 15.11 3 12.344 3 8.95 3 6.178 5.178 4 7.95 4A5.39 5.39 0 0 1 12 5.881Z"/></svg>
-            <button class="bg-secondary p-1 rounded-2xl self-end">
-              <p class="m-0 text-sm">Post</p>
+            <button class="bg-secondary hover:bg-primary hover:text-white ease-in duration-150 py-1 px-2 rounded-2xl self-end">
+              <p class="m-0 font-bold text-sm">Post</p>
             </button>
           </div>
         </div>
         <!--Make sure the template element has a v-for to loop through posts-->
         <template v-for="n in 10">
         <!--Post-->
-        <div class="text-text border max-w-xl my-3 mx-2 text-xl">
+        <div class="text-text border min-w-xl max-w-xl my-3 mx-2 text-xl">
           <!--user section-->
           <div class="flex items-center space-x-4">
             <!--Placeholder image replace when necessary-->

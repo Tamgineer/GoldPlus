@@ -4,8 +4,7 @@
     });
 </script>
 
-<template>
-    <!--h-screen flex items-center justify-center-->
+<template> 
     <div class="p-1 font-body flex items-center justify-center">
         <div class="max-w-xl min-w-80 h-80 border-2 m-2 p-2 border-primary text-primary">
             <div class="flex flex-col mt-5">

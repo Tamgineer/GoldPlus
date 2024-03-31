@@ -49,7 +49,7 @@ export default defineNuxtConfig({
   },
 })
 ```
-You will also need to set up authentication to google (this project relies on redirects) and a firestore database. You will also need to download the service account JSON which can be accessed in the service account tab of your project settings and clicking `generate new private key` save the JSON file and create a copy, rename the copy to `service-account.json` and putting it in the root directory.
+You will also need to set up authentication to google (this project relies on redirects) and a firestore database, which can be set up in the firebase console. You will also need to download the service account JSON which can be accessed in the service account tab of your project settings and clicking `generate new private key` save the JSON file and create a copy, rename the copy to `service-account.json` and putting it in the root directory.
 
 then add a `.env` file in the root directory and add the following
 

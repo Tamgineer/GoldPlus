@@ -35,7 +35,7 @@
         </div>
         <!--Make sure the template element has a v-for to loop through posts-->
         <template v-for="n in 10">
-          <post/>
+          <Post/>
       </template>
     </div>
 </template>

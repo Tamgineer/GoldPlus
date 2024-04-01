@@ -9,6 +9,7 @@ export default defineNuxtConfig({
   vuefire: {
     auth: {
       enabled: true,
+      sessionCookie: true,
     },
     config: {
       apiKey: "AIzaSyAJ9Xu5HokhED_QYVXRK0H2GDOFxBSWQaE",

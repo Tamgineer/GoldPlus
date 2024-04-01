@@ -1,3 +1,7 @@
+<script setup>
+ const { post } = defineProps(['post']); 
+</script>
+
 <template>
     <div>
     <!--Post-->
@@ -7,8 +11,8 @@
             <!--Placeholder image replace when necessary-->
             <img src="/placeholder.png" class="w-12 h-12 m-1 inline-block rounded-full"/>
             <div>
-              <div class="font-bold text-l">BirdLover123</div>
-              <div class="font-thin text-xs">@birdsAreCool</div>
+              <div class="font-bold text-l">{{ post.displayName }}</div>
+              <div class="font-thin text-xs">@{{ post.username }}</div>
             </div>
             <!--user tags-->
             <div class="w-full pr-1 text-xs flex justify-end space-x-2">

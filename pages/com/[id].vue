@@ -2,6 +2,14 @@
 
     const CommunityName = useRoute().params.id;
 
+    const p = {
+        pfpURL: "/placeholder.png",
+        displayName: "BirdLover123",
+        username: "birdsAreCool",
+        userTags: ["computer science", "creative computing", "game design"],
+        content: "We love lorem ipsum!! lorem ipsum so cool! I love lorum ipsum, why is lorum ipsum called lorum ipsum???"
+    }
+
 </script>
 
 <template>
@@ -36,7 +44,7 @@
     </div>
     <div class="text-2xl pb-4 font-body flex flex-col items-center justify-center">
         <template v-for="n in 10">
-            <post/>
+            <post :post="p"/>
         </template>
     </div>
     

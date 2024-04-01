@@ -1,5 +1,12 @@
-<script>
-    
+<script setup>
+  // this is to demonstrate handling the document obj
+   const p = {
+    pfpURL: "/placeholder.png",
+    displayName: "BirdLover123",
+    username: "birdsAreCool",
+    userTags: ["computer science", "creative computing", "game design"],
+    content: "We love lorem ipsum!! lorem ipsum so cool! I love lorum ipsum, why is lorum ipsum called lorum ipsum???"
+   } 
 </script>
 
 <template>
@@ -35,7 +42,7 @@
         </div>
         <!--Make sure the template element has a v-for to loop through posts-->
         <template v-for="n in 10">
-          <Post/>
+          <Post :post="p"/>
       </template>
     </div>
 </template>

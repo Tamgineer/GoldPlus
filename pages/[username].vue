@@ -8,7 +8,11 @@
         username: username,
         userTags: ["computer science", "creative computing", "game design"],
         content: "We love lorem ipsum!! lorem ipsum so cool! I love lorum ipsum, why is lorum ipsum called lorum ipsum???"
-    } 
+    }
+    
+    definePageMeta({
+        middleware: ["auth"],
+    })
 
 </script>
 

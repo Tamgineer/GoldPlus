@@ -1,4 +1,9 @@
 <script setup>
+
+  definePageMeta({
+    middleware: ["auth"],
+  })
+
   // this is to demonstrate handling the document obj
    const p = {
     pfpURL: "/placeholder.png",

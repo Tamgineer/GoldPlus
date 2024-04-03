@@ -22,6 +22,6 @@
         <!--input-->
         <input type="text" class="h-9 w-full">
         <!--send button-->
-        <button class="bg-secondary h-9">send</button>
+        <button class="bg-secondary p-2 text-white h-9">send</button>
     </div>
 </template>

@@ -1,0 +1,21 @@
+{
+    "community": [
+      {
+        "name": "comp sci",
+        "desc": "....",
+        "post-attrib": ["...."],
+        "chat": [
+          {
+            "userURL": "....",
+            "content": "....",
+            "userID": "...."
+          },
+          {
+            "userURL": "....",
+            "content": "....",
+            "userID": "...."
+          }
+        ]
+      }
+    ]
+  }

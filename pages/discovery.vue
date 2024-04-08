@@ -45,7 +45,7 @@
             </p>
             <!--join button-->
             <button class="bg-secondary hover:bg-primary hover:text-white ease-in duration-150 font-bold px-2 m-2 rounded-full">Join</button>
-
+            <button class="bg-secondary hover:bg-primary hover:text-white ease-in duration-150 font-bold px-2 m-2 rounded-full"><a :href="'/' + c.username + '/post'">visit</a></button>
         </div>
         </template>
         

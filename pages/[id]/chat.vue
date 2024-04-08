@@ -6,6 +6,7 @@
 </script>
 
 <template>
+    <div class="bg-secondary text-white font-body ml-1 p-1 w-fit rounded-xl hover:bg-white hover:text-black ease-in duration-150"><a href="post">return</a></div>
     <div class="max-w-full font-body overflow-y-scroll h-[38rem]">
         <div v-for="n in 20" class="flex h-fit my-2">
             <!--message-->

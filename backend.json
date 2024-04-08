@@ -1,0 +1,22 @@
+{
+    "community": [ 
+      {
+        "name": "comp sci",
+        "username": "compsci",
+        "desc": "Computer science is the study of computation, information, and automation.",
+        "posts": [],
+        "chat": [
+          {
+            "userURL": "....",
+            "content": "....",
+            "userID": "...."
+          },
+          {
+            "userURL": "....",
+            "content": "....",
+            "userID": "...."
+          }
+        ]
+      }
+    ]
+  }

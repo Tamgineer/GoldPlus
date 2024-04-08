@@ -1,7 +1,8 @@
 <script>
-    export default {
-        
-    }
+    definePageMeta({
+        layout: "default",
+        middleware: ["auth"],
+    });
 </script>
 
 <template>

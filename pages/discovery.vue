@@ -1,3 +1,8 @@
+<script setup>
+    import back from "../backend.json"
+</script>
+
+
 <script>
     definePageMeta({
         layout: "default",
@@ -7,7 +12,7 @@
 
 <template>
     <div class="font-body text-primary flex flex-wrap items-center justify-center">
-        <template v-for="n in 10">
+        <template v-for="c in back.community">
         <!--Community module-->
         <div class="w-60 min-h-64 mx-4 my-2 relative border-primary border-2">
             <!--Banner-->
@@ -31,12 +36,12 @@
             <!--others who follow-->
             <p class="text-xs mx-2 text-gray-400">foo, bar and more follow...</p>
             <!--Community name-->
-            <p class="font-bold mx-2">LoremGang</p>
+            <p class="font-bold mx-2">{{ c.name }}</p>
             <!--Community username-->
-            <p class="text-xs mx-2 my-1">@lorem</p>
+            <p class="text-xs mx-2 my-1">@{{ c.username }}</p>
             <!--Description-->
             <p class="mx-2 text-xs">
-                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type
+                {{ c.desc }}
             </p>
             <!--join button-->
             <button class="bg-secondary hover:bg-primary hover:text-white ease-in duration-150 font-bold px-2 m-2 rounded-full">Join</button>

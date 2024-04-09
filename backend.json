@@ -35,6 +35,24 @@
             "userID": "...."
           }
         ]
+      },
+      {
+        "name": "art",
+        "username": "art",
+        "desc": "Art is an ecpression",
+        "posts": [],
+        "chat": [
+          {
+            "userURL": "....",
+            "content": "....",
+            "userID": "...."
+          },
+          {
+            "userURL": "....",
+            "content": "....",
+            "userID": "...."
+          }
+        ]
       }
     ]
   }

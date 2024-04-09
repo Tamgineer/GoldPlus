@@ -18,7 +18,7 @@
         <div class="flex items-center px-1">
             <ul class="flex m-0 p-0 list-none">
                 <li class="text-primary"><a class="block no-underline p-2 hover:underline underline-offset-8 decoration-4" href="/discovery">discovery</a></li>
-                <li class="text-primary"><a class="block no-underline p-2 hover:underline underline-offset-8 decoration-4" href="#">Communities</a></li>
+                <li class="text-primary"><a class="block no-underline p-2 hover:underline underline-offset-8 decoration-4" href="/communities">Communities</a></li>
             </ul>
             <img :src="user == null ? '/placeholder.png' : user.photoURL" class="w-10 h-10 rounded-full">
         </div>

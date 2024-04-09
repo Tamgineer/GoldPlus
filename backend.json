@@ -17,6 +17,24 @@
             "userID": "...."
           }
         ]
+      },
+      {
+        "name": "creative computing",
+        "username": "creativeComputing",
+        "desc": "Whether you’re interested in creative coding, digital art, electronic music, or app and games development, this degree will prepare y..",
+        "posts": [],
+        "chat": [
+          {
+            "userURL": "....",
+            "content": "....",
+            "userID": "...."
+          },
+          {
+            "userURL": "....",
+            "content": "....",
+            "userID": "...."
+          }
+        ]
       }
     ]
   }
